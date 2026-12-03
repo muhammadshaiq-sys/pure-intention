@@ -1,0 +1,22 @@
+// Page photos. Replace a file in assets/images/ (same name) to change a picture.
+const IM = {
+  "0": "assets/images/photo-0.jpg",
+  "1": "assets/images/photo-1.jpg",
+  "2": "assets/images/photo-2.jpg",
+  "3": "assets/images/photo-3.jpg",
+  "4": "assets/images/photo-4.jpg",
+  "5": "assets/images/photo-5.jpg",
+  "6": "assets/images/photo-6.jpg",
+  "7": "assets/images/photo-7.jpg",
+  "8": "assets/images/photo-8.jpg",
+  "9": "assets/images/photo-9.jpg",
+  "L": "assets/images/logo.jpg",
+  "10": "assets/images/photo-10.jpg",
+  "11": "assets/images/photo-11.jpg",
+  "12": "assets/images/photo-12.jpg",
+  "13": "assets/images/photo-13.jpg",
+  "14": "assets/images/photo-14.jpg",
+  "15": "assets/images/photo-15.jpg",
+  "16": "assets/images/photo-16.jpg",
+  "17": "assets/images/photo-17.jpg",
+};
